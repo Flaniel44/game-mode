@@ -1,0 +1,11 @@
+.appdata/
+.dotnet-home/
+.nuget/
+**/bin/
+**/obj/
+publish/*.pdb
+publish/*.json
+publish/*.dll
+launcher-publish/
+GameModeLauncher.exe
+publish-staged/
